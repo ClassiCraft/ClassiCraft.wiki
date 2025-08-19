@@ -22,6 +22,7 @@
 - Claim **only** what you’ll use soon.
 - Post your town rules at spawn or via Discord/wiki link.
 - Keep public farms tidy; replant and don’t hog.
+- You can of course make your own discord or wiki to discuss town events, but if you establish a town, please make a town forum post in our discord! This is primarily where we want to see people chatting about their towns if possible!
 
 ## Nations (Late-Game)
 - Form blocs for diplomacy and trade routes.  
