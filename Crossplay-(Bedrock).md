@@ -1,13 +1,15 @@
 # Crossplay (Bedrock)
 
-We support Bedrock Edition via Geyser/Floodgate so console & mobile friends can join.
+We support Bedrock via **Geyser/Floodgate**. Console & mobile players can join.
 
-## Connecting
-- **Server:** `play.classicraft.org`
+## Fastest way (Consoles)
+We run **MCXboxBroadcast**, which makes the server show up in your **Friends tab** (as a joinable session) when you’re friends with the broadcasting account. Join from Friends → “Joinable Friends.” No DNS tricks needed. To add, add "PlayClassiCraft".
+
+## Manual add (Bedrock)
+- **Server/IP:** `play.classicraft.org`
 - **Port:** `19132` (default Bedrock port)
-- If this ever changes, check the server MOTD or website.
-- Or simply add "PlayClassiCraft" as an xbox friend to join from any device.
 
 ## Notes
-- Some Java-only features (custom models, certain resource packs) may not appear on Bedrock.
-- Skins and name formatting differ; that’s normal.
+- Some Java-only visuals (certain resource-pack models) may differ on Bedrock.
+- Skins/name formatting can vary; that’s normal.
+- If you can’t see the Friends session, add by IP (above) or ensure your Microsoft account privacy settings allow joining friends.
