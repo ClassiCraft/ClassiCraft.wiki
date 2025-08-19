@@ -1,1 +1,28 @@
-a
+# ClassiCraft
+
+- [[Home]]
+- **Start Here**
+  - [[Getting Started]]
+  - [[Rules]]
+  - [[FAQ]]
+- **Play Systems**
+  - [[Commands]]
+  - [[Towns & Claims (Towny)]]
+  - [[Economy]]
+  - [[Player Shops]]
+  - [[Auctions & Market]]
+  - [[Skills & Licenses]]
+  - [[Transport & Travel]]
+  - [[BlueMap Guide]]
+  - [[Resource Pack]]
+  - [[Crossplay (Bedrock)]]
+- **Community**
+  - [[Events]]
+  - [[Reporting & Appeals]]
+  - [[Report a Bug]]
+- **Staff / Internal**
+  - [[Staff Guide]]
+  - [[Moderation Playbook]]
+  - [[Changelog Template]]
+  - [[Roadmap]]
+  - [[Technical Notes]]
