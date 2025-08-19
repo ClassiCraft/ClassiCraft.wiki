@@ -10,13 +10,11 @@ Line 2: <quantity>
 Line 3: <buy/sell price>
 Line 4: Buy/Sell/Combo 
 
-(Choose if you want it to be a buy shop, a sell shop, or a combination. IF YOU DO A COMBO SHOP, make sure to follow line 3 where you put the buy price first, and the sell price second.
-
 - **Buy price (B):** Player buys from *you*.  
 - **Sell price (S):** Player sells to *you*.  
 - Use **either** B, S, or both.
 
-> Some servers differ slightly; if a helper plugin is installed, use its prompts.
+> Choose if you want it to be a buy shop, a sell shop, or a combination. IF YOU DO A COMBO SHOP, make sure to follow line 3 where you put the buy price first, and the sell price second
 
 ## Tips for Success
 - Stock reliably. Empty shops hurt reputation.
