@@ -5,10 +5,10 @@ Run a store, set your prices, and build your brand.
 ## Chest Shops (Sign Format)
 Typical sign format (your name auto-fills on creation):
 
-- Line 1: [shop]
-- Line 2: <quantity>
-- Line 3: <buy/sell price>
-- Line 4: Buy/Sell/Combo 
+``Line 1: [shop]``
+``Line 2: <quantity>``
+``Line 3: <buy/sell price>``
+``Line 4: Buy/Sell/Combo ``
 
 - **Buy price (B):** Player buys from *you*.  
 - **Sell price (S):** Player sells to *you*.  
