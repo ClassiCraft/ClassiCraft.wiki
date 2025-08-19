@@ -5,7 +5,7 @@ _For moderators and admins._
 ## Hierarchy (loose)
 trial helper → helper → trial mod → moderator → community manager → admin → owner
 
-> This Heirarchy only exists as an order, to climb, each member of staff gets an exact and equal say and opinion.
+> This Heirarchy only exists as an order to climb. Each member of staff gets an exact and equal say and opinion.
 
 ## Principles
 - De-escalate first. Apply the **minimum** necessary action.
