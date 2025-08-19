@@ -5,6 +5,7 @@
   - [[Getting Started]]
   - [[Rules]]
   - [[FAQ]]
+  - [[Chest Protection (Signs)]]
 - **Play Systems**
   - [[Commands]]
   - [[Towns & Claims (Towny)]]
