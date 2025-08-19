@@ -1,40 +1,42 @@
 # Commands
 
-> Exact availability may vary by rank or town role. When in doubt, use `/help` or ask staff.
+> Availability can vary by rank/town role. Use `/help` in-game.
 
-## Global / Utility
-- `/spawn` — return to spawn
-- `/back` — return to your last location (after death/teleport)
-- `/tpa <player>` • `/tpaccept` — request/accept teleports (if enabled)
-- `/bal` • `/pay <player> <amount>` — wallet and payment
-- `/shop` — server/admin shop GUI (ShopGUI+)
-- `/sit` — sit on blocks (GSit)
+## Global / Utility (EssentialsX core)
+- `/spawn`, `/back`
+- `/msg <player> <text>` • `/r` (reply)
+- `/bal` • `/pay <player> <amount>`
+- `/ignore <player>` • `/mail`
 
-## Homes & Travel (HuskHomes)
-- `/sethome [name]` — set a home
-- `/home [name]` — go to a home
-- `/delhome [name]` — delete a home
-- `/rtp` — random teleport (if available)
-- Warps/Ports may exist via towns or server builds. See [[Transport & Travel]].
+## Homes & Teleport (HuskHomes)
+- `/sethome [name]` • `/home [name]` • `/delhome [name]`
+- `/tpa <player>` • `/tpaccept` • `/tpdeny`
+- `/rtp` (if enabled)
+- Admins: `/tp <player>`, `/warp <name>` (see staff docs)
 
-## Towny Basics
-- `/t new <name>` — create a town
-- `/t invite <player>` • `/t accept` — recruit residents
-- `/t claim` — claim chunks around you
-- `/t unclaim` — unclaim current chunk
-- `/t deposit <amount>` — fund the town bank
-- `/plot set <type>` — set plot type (e.g., `shop`, `farm`, `embassy`, `wilds`)
-- `/n new <name>` — create a nation (late-game)
-- More: `/t ?` and `/n ?`
+## Towny (high-use subset)
+- `/t new <name>` • `/t delete` (mayor only)
+- `/t invite <player>` • `/t accept`
+- `/t claim` • `/t unclaim` • `/t outpost` (if enabled)
+- `/t deposit <amount>` • `/t withdraw <amount>` (mayor/assistant)
+- `/plot set <type>` • `/plot toggle pvp|mobs|fire|explosion`
+- `/t toggle pvp|mobs|fire|explosion|public|taxpercent`
+- `/t set taxes <amount>` • `/t set taxpercent <on|off>`
+- `/t rank add <player> <rank>` • `/t rank remove <player> <rank>`
+- `/t spawn [town]` (if town is public)
 
 ## Shops & Market
-- Player chest shops (look for sign format in [[Player Shops]])
-- `/ah` — open auctions (if enabled)
+- **Server Shop (ShopGUI+):** `/shop`
+- **Player Chest Shops:** see [[Player Shops]] for sign format
+- **Auctions:** `/ah` (if enabled on the server)
 
-## BlueMap
-- Visit https://map.classicraft.org for live map & location sharing.
+## Movement & QoL
+- **GSit:** `/sit`
+- **VeinMiner:** `/veinminer` (help & toggles), or via the VeinMiner enchant
 
-## Helpful Essentials
-- `/mail` — leave messages for offline players
-- `/ignore <player>` — mute a player locally
-- `/rules` — show server rules
+## Moderation (Staff • LiteBans)
+- `/warn <player> [reason]`
+- `/mute <player> [time] [reason]` • `/unmute <player>`
+- `/kick <player> [reason]`
+- `/tempban <player> <time> [reason]` • `/ban <player> [reason]` • `/unban <player>`
+- `/history <player>` (view past punishments)
