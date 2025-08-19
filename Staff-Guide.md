@@ -2,21 +2,31 @@
 
 _For moderators and admins._
 
+## Hierarchy (loose)
+trial helper → helper → trial mod → moderator → community manager → admin → owner
+
+> This Heirarchy only exists as an order, to climb, each member of staff gets an exact and equal say and opinion.
+
 ## Principles
 - De-escalate first. Apply the **minimum** necessary action.
-- Preserve evidence. Screenshot, log, and document.
-- Be consistent. Same behavior → same outcome.
+- Preserve evidence (screenshots/logs) and document actions.
+- Be consistent; same behavior → same outcome.
 
 ## Toolkit
-- CoreProtect (rollback & lookup)
-- EssentialsX /mute, /tempban, /ban
-- Towny admin tools for claim disputes
-- Economy logs for suspicious trades
+- **LiteBans** (punishments & history)
+- **CoreProtect** (rollback & lookups)
+- **Towny Admin** (claim disputes)
+- **BlueMap Admin** (POIs/visibility)
+- Economy & log review where needed
 
-## Typical Flows
-- **Chat Harassment:** Warn → mute → tempban → ban (severity-based).
-- **Grief/Theft:** Verify via CoreProtect; roll back where appropriate; educate; escalate if malicious.
-- **Exploits:** Isolate, disable related features, notify admins, and post a PSA after patch.
+## Common Flows
+- **Chat Harassment:** Warn → `/mute` timed → `/tempban` → `/ban` (severity-based)
+- **Grief/Theft (Protected):** Verify with CoreProtect; rollback; educate; escalate if malicious
+- **Exploits/Dupes:** Isolate, disable related features, notify admins, and publish PSA after patch
 
-## Paper Trail
-- Log each action internally (who, what, when, evidence link).
+## LiteBans Quick Reference
+- `/warn <player> [reason]`
+- `/mute <player> [time] [reason]` • `/unmute <player>`
+- `/kick <player> [reason]`
+- `/tempban <player> <time> [reason]` • `/ban <player> [reason]` • `/unban <player>`
+- `/history <player>` — view past punishments
