@@ -2,30 +2,45 @@
 
 **Towny** powers our land protection and city-building. Join a town or found your own—grow into a nation if that’s your thing.
 
+> **Server stance:** The **wilderness is open**. You can break/place/loot in the wild. Towny exists to protect towns and shared projects—not to force everyone into towns.
+
 ## Why Towny?
 - **Protection:** Keep builds safe from grief.
 - **Economy:** Taxes, upkeep, and town banks encourage active communities.
 - **Roles & Plots:** Fine control over who can build, farm, or run shops.
 
 ## Quickstart
-1. **Find Land:** Use the live map or /rtp to scout.  
-2. **Join a Town:** Ask in chat or check town boards at spawn.  
-3. **Or Create One:** `/t new <name>` then `/t claim` around your center.  
-4. **Fund It:** `/t deposit <amount>` to cover upkeep/taxes.  
-5. **Plot Types:** Use `/plot set <type>` (`shop`, `farm`, `embassy`, `wilds`, `inn`, etc.).
+1. **Scout land** via /rtp or the live map: <https://map.classicraft.org>  
+2. **Join a town** (ask in chat) or **create one**: `/t new <name>`  
+3. **Claim chunks** at and around your center: `/t claim`  
+4. **Fund the bank** for upkeep & taxes: `/t deposit <amount>`  
+5. **Set plots**: `/plot set <type>` (e.g., `shop`, `farm`, `embassy`, `inn`, `wilds`)
 
-## Upkeep & Taxes
-- Towns/nations may have upkeep and resident taxes (paid daily).
-- Town banks pay upkeep. Keep funds topped up to avoid losing claims.
+> One claim = one chunk (16×16). Use `/t` help menus for details.
 
-## Etiquette & Best Practices
-- Claim **only** what you’ll use soon.
-- Post your town rules at spawn or via Discord/wiki link.
-- Keep public farms tidy; replant and don’t hog.
-- You can of course make your own discord or wiki to discuss town events, but if you establish a town, please make a town forum post in our discord! This is primarily where we want to see people chatting about their towns if possible!
+## Plot Types & Toggles (common)
+- `/plot set <type>` — change plot type (shop/farm/embassy/inn/wilds/etc.)
+- `/plot toggle pvp|mobs|fire|explosion` — per-plot flags
+- `/t toggle pvp|mobs|fire|explosion|taxpercent|public` — town-wide flags
+- `/t set taxes <amount>` or `/t set taxpercent <on|off>` — resident tax model
+- `/t set spawn` • `/t set outpost` — spawn/outpost settings (if enabled)
 
-## Nations (Late-Game)
-- Form blocs for diplomacy and trade routes.  
-- Purely optional, but great for mega-projects.
+## Ranks & Access
+- `/t rank add <player> <rank>` • `/t rank remove <player> <rank>`
+- Typical ranks: **assistant**, **builder**, **resident** (may vary by mayor preference)
 
-> Need step-by-step config details for your mayor role? See in-game `/t ?`, and ask staff if you’re stuck.
+## Upkeep, Taxes, & Bank
+- **Upkeep** (daily) auto-withdraws from the **town bank**. Keep it funded.
+- **Taxes** apply to residents (flat or % if enabled).
+- If the bank empties, claims may fall.
+
+## Best Practices
+- Claim only what you can use soon; expand gradually.
+- Post town rules on a board or Discord.
+- Public farms: replant and keep tidy.
+
+## Nations (late-game)
+- Create diplomatic blocs and trade routes with `/n new <name>`.
+- Optional, but great for mega-projects.
+
+*Last updated:* Aug 19, 2025
