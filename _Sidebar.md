@@ -17,6 +17,7 @@
   - [[BlueMap Guide]]
   - [[Resource Pack]]
   - [[Crossplay (Bedrock)]]
+  - [[Villagers]]
 - **Community**
   - [[Events]]
   - [[Reporting & Appeals]]
